@@ -19,7 +19,7 @@
 
 #### Java 자동 설치
 
-런처가 유효한 버전의 Java를 찾지 못하면 자동으로 설치하는 옵션을 제공해요. 런처는 `.mrslauncher/runtime/x64`에 Java를 다운로드하고, 런처 실행 시에만 사용돼요. **이 방법으로 Java를 설치하는 것을 권장해요.**
+런처가 유효한 버전의 Java를 찾지 못하면 자동으로 설치하는 옵션을 제공해요. 런처는 `.btylauncher/runtime/x64`에 Java를 다운로드하고, 런처 실행 시에만 사용돼요. **이 방법으로 Java를 설치하는 것을 권장해요.**
 
 <img src="https://i.imgur.com/YqbEd2C.png" width="75%" height="75%" alt="Automatic Java Install">
 
