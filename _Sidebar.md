@@ -1,5 +1,5 @@
 # Contents
-* [**Home**](https://github.com/Rodin1a/BearTycoonLauncherWiki/wiki)
+* [**Home**](https://github.com/Rodin1a/BearTycoonLauncher/wiki)
   * [왜 커스텀 런처를 사용해야 하나요?](https://github.com/Rodin1a/BearTycoonLauncher/wiki#%EC%99%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-%EB%9F%B0%EC%B2%98%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94)
   * [런처 데이터 폴더](https://github.com/Rodin1a/BearTycoonLauncher/wiki#%EB%9F%B0%EC%B2%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%B4%EB%8D%94)
 * [**다운로드 및 설치**](https://github.com/Rodin1a/BearTycoonLauncher/wiki/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98)
